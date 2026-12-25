@@ -1,0 +1,12 @@
+// line up vehicles: node cars.js out.png tod kinds(comma) [camx,y,z>tx,ty,tz>fov]...
+const {chromium}=require('playwright');(async()=>{const [,,out,tod,kinds,...cs]=process.argv;const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage({viewport:{width:960,height:600}});p.on('pageerror',e=>console.log('E',e.stack.slice(0,400)));p.on('console',m=>{const t=m.text();if(!/ReadPixels|GPU stall/.test(t)&&m.type()!=='log')console.log(t.slice(0,600))});
+await p.goto('http://localhost:8123/index.html?q=high&at=72.8236,18.9355,350');await p.waitForFunction(()=>window.__g);await p.evaluate(()=>{__g.G.hold=1;document.body.classList.add('bare');__g.pr=__g.post.render});
+for(let i=0;i<60;i++){await p.evaluate(async()=>{const m=await import('./js/main.js');__g.post.render=()=>{};for(let i=0;i<6;i++)m.frame(.05);__g.post.render=__g.pr});await p.waitForTimeout(100);if(await p.evaluate(()=>__g.G.mode=='ride'))break}
+await p.evaluate(([tod,kinds])=>{__g.setTod(tod);const A=__g.actors,B=__g.bike,M=A.M.clone(),h=B.h,o=[B.x,B.y,B.z],K=kinds.split(',');B.g.visible=false;__g.K0=[o,h];const C=[[.78,.78,.76],[.32,.33,.34],[.40,.03,.03],[.05,.07,.12]];window.__v=[];A.update=()=>{A.crowd.begin?.();for(const k in A.pool)A.pool[k].begin();K.forEach((k,i)=>{const u=(i-(K.length-1)/2)*2.7;M.makeRotationY(h+.0).setPosition(o[0]+Math.cos(h)*u,o[1],o[2]-Math.sin(h)*u);const V=__v[i]??={k,r:(i*.23+.1)%1};A.pool[k].put(M,A.paint?.(k,V.r)||C[i%4],V.r,0,0,0);if(/moto|scoot|rick/.test(k))A.crew(V,M,0)});for(const k in A.pool)A.pool[k].end();A.crowd.end()}},[tod,kinds]);
+let i=0;const fs=[];for(const c of cs){await p.evaluate(async c=>{const [a,t,f]=c.split('>');const m=await import('./js/main.js'),B=__g.bike,[o,h]=__g.K0;const L=s=>{const [x,y,z]=s.split(',').map(Number);return [o[0]+Math.cos(h)*x+Math.sin(h)*z,o[1]+y,o[2]-Math.sin(h)*x+Math.cos(h)*z]};B.camera=cam=>{cam.position.set(...L(a));cam.lookAt(...L(t));cam.near=.05;cam.fov=+f;cam.updateProjectionMatrix()};m.frame(.02);m.frame(.02)},c);const f=`work/_k${process.pid}_${i++}.png`;await p.screenshot({path:f});fs.push(f)}await b.close();
+require('child_process').execSync(`venv/bin/python -c "
+from PIL import Image
+I=[Image.open(f) for f in '${fs.join(' ')}'.split()];r=(len(I)+1)//2
+o=Image.new('RGB',(1920,600*r))
+for i,x in enumerate(I): o.paste(x,(i%2*960,i//2*600))
+o.save('${out}')"`)})()

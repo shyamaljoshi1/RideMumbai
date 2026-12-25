@@ -1,0 +1,71 @@
+a1|salim|अरे राहुल! पीली टी-शर्ट जँच रही है तुझ पे।|Arre Rahul! The yellow shirt suits you.
+a2|rahul|शुक्रिया सलीम भाई। यूलू भी चार्ज है, और मैं भी।|Thanks, Salim bhai. The Yulu is charged, and so am I.
+a3|salim|दूध, ब्रेड और मैगी। शिवाजी पार्क जाना है। सिग्नल देख के चलना।|Milk, bread and Maggi for Shivaji Park. Mind the signals.
+a4|f|अरे वाह, इतनी जल्दी? थैंक यू भैया।|Oh wow, so quick? Thank you, bhaiya.
+a5|rahul|पहला ऑर्डर हो गया। माँ को फ़ोन करना पड़ेगा।|First order done. I have to call Maa.
+b1|maa|बेटा, खाना खाया कि नहीं?|Beta, have you eaten or not?
+b2|rahul|खा लिया माँ। मीरा की फ़ीस मैं भेज दूँगा, चिंता मत करो।|I've eaten, Maa. I'll send Meera's fees, don't worry.
+b3|maa|पाँच हज़ार बाकी हैं बेटा। अपना भी ध्यान रखना।|Five thousand still to pay, beta. Look after yourself too.
+b4|m|केक का सामान आ गया! आज बेटी का जन्मदिन है।|The cake things are here! It's my daughter's birthday.
+b5|rahul|हैप्पी बर्थडे बोलना मेरी तरफ़ से।|Wish her a happy birthday from me.
+c1|rahul|सुबह ब्लिंकिट, दोपहर ज़ोमैटो। पीली उतारो, लाल पहनो।|Blinkit in the morning, Zomato at lunch. Off with the yellow, on with the red.
+c2|m|रसम इडली! भाई, तूने मेरी जान बचा ली।|Rasam idli! Brother, you just saved my life.
+c3|rahul|परीक्षा अच्छे से देना भाई।|Do well in your exam, bhai.
+d1|rahul|शिवाजी पार्क के अंकल। चार बार फ़ोन कर चुके हैं।|The uncle from Shivaji Park. He has called four times already.
+d2|uncle|मिसल ठंडी तो नहीं हो गई ना?|The misal hasn't gone cold, has it?
+d3|rahul|गरम है अंकल। हाथ लगा के देखो।|It's hot, uncle. Touch it and see.
+d4|uncle|हम्म। ये लो, पचास रुपये टिप।|Hmm. Here, fifty rupees tip.
+e1|rahul|साउथ बॉम्बे। यहाँ तो कबूतर भी अंग्रेज़ी बोलते हैं।|South Bombay. Here even the pigeons speak English.
+e2|f|बन मस्का और ईरानी चाय! पूरा ऑफ़िस तुम्हें दुआ देगा।|Bun maska and Irani chai! The whole office will bless you.
+e3|rahul|दुआ अच्छी है मैडम। पाँच स्टार और भी अच्छे।|Blessings are good, madam. Five stars are even better.
+f1|rahul|रात की शिफ़्ट। आधा शहर सोता है, और आधा ऑर्डर करता है।|Night shift. Half the city sleeps. The other half orders.
+f2|m|रात के बारह बजे सीताफल क्रीम। मुंबई मेरी जान!|Custard apple cream at midnight. Mumbai, I love you!
+f3|rahul|एक दिन मीरा को भी यहाँ लाऊँगा।|One day I'll bring Meera here too.
+g1|salim|बहुत बारिश है राहुल। एक बुज़ुर्ग आंटी का ऑर्डर है। गिरना मत।|It's pouring, Rahul. The order is for an old lady. Don't fall.
+g2|rahul|बारिश से क्या डरना सलीम भाई। गड्ढों से डर लगता है।|Rain doesn't scare me, Salim bhai. The potholes do.
+g3|aunty|अरे बेटा, पूरा भीग गया तू। अंदर आ, चाय पी ले।|Oh beta, you're soaked through. Come in, have some chai.
+g4|rahul|अगली बार पक्का, आंटी। माँ जैसी बात करती हो आप।|Next time for sure, aunty. You sound just like my mother.
+h1|salim|पाली हिल का ऑर्डर है। बंगला बड़ा है, नाम मत पूछना।|This one is for Pali Hill. Big bungalow. Don't ask whose.
+h2|guard|रुको! अंदर शूटिंग चल रही है।|Stop! There's a shoot going on inside.
+h3|rahul|साहब की आइसक्रीम है। पिघल गई, तो आप ही समझाना।|It's sir's ice cream. If it melts, you explain it to him.
+h4|guard|अरे, तो जल्दी जाओ ना!|Arre, then hurry up and go!
+i1|maa|राहुल, मीरा कल मुंबई आ रही है। कॉलेज में दाख़िला मिल गया!|Rahul, Meera is coming to Mumbai tomorrow. She got into college!
+i2|rahul|सच में? माँ, बस ये आख़िरी ऑर्डर, और फ़ीस पूरी।|Really? Maa, just this last order and the fees are done.
+i3|f|नवी मुंबई में स्वागत है! यहाँ ट्रैफ़िक नहीं है, बस हवा है।|Welcome to Navi Mumbai! No traffic here, only wind.
+i4|rahul|फ़ीस पूरी हो गई। पूरे पाँच हज़ार।|The fees are done. All five thousand.
+j1|rahul|आज का ऑर्डर मेरा है। दो पाव भाजी, बटर मार के।|Today the order is mine. Two pav bhaji, extra butter.
+j2|meera|भैया! समुंदर इतना बड़ा है, फ़ोन पे तो बताया ही नहीं!|Bhaiya! The sea is this big, and you never told me on the phone!
+j3|rahul|फ़ीस भर दी है मीरा। अब बस तू पढ़।|The fees are paid, Meera. Now you just study.
+j4|meera|और तुम, भैया?|And you, bhaiya?
+j5|rahul|मैं? एक और ऑर्डर आया है।|Me? Another order just came in.
+p1|m|ऑर्डर तैयार है। ले जाओ।|Order's ready. Take it.
+p2|salim|पैक हो गया। निकलो, आराम से।|Packed. Off you go, and go easy.
+t1|m|थैंक यू बॉस। पाँच स्टार पक्का।|Thank you, boss. Five stars, promise.
+t2|f|थैंक यू भैया। पानी पियोगे?|Thank you, bhaiya. Would you like some water?
+t3|uncle|आ गए? बहुत बढ़िया।|You're here? Very good.
+k1|rahul|चलो, अब लाल।|Right, red now.
+k2|rahul|पीला टाइम।|Yellow time.
+l1|rahul|थोड़ा लेट हो गया। माफ़ कर दो।|A little late. Please forgive me.
+o1|pm1|आह आह आह!|
+o2|pm2|अरे अरे अरे!|
+o3|pf1|आई आई आई!|
+o4|pf2|आह आह आह!|
+x1|pm1|अरे भाई! देख के चला ना!|Arre bhai! Watch where you're riding!
+x2|pm2|अंधा है क्या?|Are you blind?
+x3|pm3|हाय, मेरी कमर!|Ow, my back!
+x4|pm1|ये फुटपाथ है, रेस कोर्स नहीं!|This is a footpath, not a racecourse!
+x5|pm2|दस मिनट में डिलीवरी, एक मिनट में हॉस्पिटल!|Ten-minute delivery, one-minute hospital!
+x6|pm3|तेरी रेटिंग, एक स्टार!|Your rating: one star!
+x7|pm1|ए! रुक! किधर भाग रहा है?|Hey! Stop! Where are you running off to?
+x8|pm2|अरे बाप रे! ब्रेक नहीं है क्या?|Baap re! Does that thing have no brakes?
+y1|pf1|हे भगवान! पागल है क्या?|Hey Bhagwan! Are you mad?
+y2|pf2|भैया, आराम से चलाओ ना!|Bhaiya, ride gently, will you!
+y3|pf1|मेरा फ़ोन टूट जाता अभी!|You nearly broke my phone!
+y4|pf2|हाय राम! चोट लग जाती तो?|Hai Ram! What if I'd been hurt?
+y5|pf1|नंबर नोट कर लिया है मैंने तुम्हारा!|I've noted down your number!
+z1|rahul|सॉरी, सॉरी! लगी तो नहीं?|Sorry, sorry! Are you hurt?
+z2|rahul|माफ़ करना! ग़लती मेरी थी।|Forgive me! That was my fault.
+z3|rahul|ब्रेक लगाया था, सच में!|I did brake. Honestly!
+v1|pm3|ओ भाई! गाड़ी दिख नहीं रही क्या?|O bhai! Can't you see the car?
+v2|pm1|पेंट का पैसा कौन देगा?|Who's going to pay for the paint?
+v3|pm2|चल हट! साइड ले!|Move it! Get to the side!

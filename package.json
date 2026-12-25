@@ -1,0 +1,7 @@
+{
+  "name": "mumbai-ride",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rahul delivers Mumbai: a 3D browser riding game set in Mumbai and Navi Mumbai",
+  "scripts": { "start": "node serve.js" }
+}
